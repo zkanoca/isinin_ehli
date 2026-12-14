@@ -33,7 +33,7 @@ new #[Title('Bahşiş gönder')] class extends Component
 
     public function send(): void
     {
-        $limits = config('hizmetburada.tips');
+        $limits = config('isinin_ehli.tips');
 
         $validated = $this->validate([
             'amount' => ['required', 'numeric', 'min:'.$limits['minimum'], 'max:'.$limits['maximum']],
@@ -108,7 +108,7 @@ new #[Title('Bahşiş gönder')] class extends Component
 
             <div class="mt-6 rounded-2xl border border-stone-200 bg-white p-6">
                 @if ($this->tip)
-                    @php($tips = config('hizmetburada.tips'))
+                    @php($tips = config('isinin_ehli.tips'))
                     <h2 class="text-lg font-semibold">Teşekkürler! 💚</h2>
                     <p class="mt-2 text-stone-700">
                         <strong>{{ number_format((float) $this->tip->amount, 2, ',', '.') }} ₺</strong> tutarındaki bahşişiniz kaydedildi.
@@ -139,7 +139,7 @@ new #[Title('Bahşiş gönder')] class extends Component
                         <fieldset>
                             <legend class="text-sm font-medium">Tutar (₺)</legend>
                             <div class="mt-2 flex flex-wrap gap-2">
-                                @foreach (config('hizmetburada.tips.amounts') as $preset)
+                                @foreach (config('isinin_ehli.tips.amounts') as $preset)
                                     <button type="button" wire:key="amount-{{ $preset }}" wire:click="chooseAmount({{ $preset }})"
                                             @class([
                                                 'rounded-xl border px-4 py-2 font-semibold',
@@ -147,7 +147,7 @@ new #[Title('Bahşiş gönder')] class extends Component
                                                 'border-stone-300 hover:border-brand-400' => (string) $preset !== $amount,
                                             ])>{{ $preset }} ₺</button>
                                 @endforeach
-                                <input type="number" wire:model.live.debounce.300ms="amount" min="{{ config('hizmetburada.tips.minimum') }}" step="1"
+                                <input type="number" wire:model.live.debounce.300ms="amount" min="{{ config('isinin_ehli.tips.minimum') }}" step="1"
                                        class="w-32 rounded-xl border border-stone-300 px-3 py-2 outline-none focus:border-brand-500 focus:ring-4 focus:ring-brand-100" aria-label="Başka tutar">
                             </div>
                             @error('amount') <p class="mt-1 text-sm text-rose-600">{{ $message }}</p> @enderror

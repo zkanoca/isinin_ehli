@@ -160,7 +160,7 @@ new class extends Component
                         <span class="sr-only">Şehir</span>
                         <select wire:model.live="city" class="w-full rounded-2xl border border-stone-300 bg-white px-4 py-4 text-base shadow-sm outline-none focus:border-brand-500 focus:ring-4 focus:ring-brand-100">
                             <option value="">Tüm şehirler</option>
-                            @foreach (config('hizmetburada.cities') as $cityName)
+                            @foreach (config('isinin_ehli.cities') as $cityName)
                                 <option value="{{ $cityName }}">{{ $cityName }}</option>
                             @endforeach
                         </select>

@@ -18,22 +18,22 @@ class DatabaseSeeder extends Seeder
 
         User::factory()->admin()->create([
             'name' => 'Site Yöneticisi',
-            'email' => 'admin@hizmetburada.test',
+            'email' => 'admin@isininehli.test',
         ]);
 
         User::factory()->customer()->create([
             'name' => 'Deneme Müşteri',
-            'email' => 'musteri@hizmetburada.test',
+            'email' => 'musteri@isininehli.test',
         ]);
 
         $services = Service::query()->get()->groupBy('category_id');
 
         User::factory()->provider()->create([
             'name' => 'Deneme Usta',
-            'email' => 'usta@hizmetburada.test',
+            'email' => 'usta@isininehli.test',
         ]);
 
-        User::factory()->provider()->count(39)->create()->push(User::query()->where('email', 'usta@hizmetburada.test')->first())
+        User::factory()->provider()->count(39)->create()->push(User::query()->where('email', 'usta@isininehli.test')->first())
             ->each(function (User $provider) use ($services): void {
                 $offered = $services->random()->shuffle()->take(fake()->numberBetween(1, 3));
 

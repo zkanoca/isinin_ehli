@@ -18,7 +18,7 @@ class TipTest extends TestCase
 
     public function test_member_sends_a_tip_and_gets_a_payment_reference(): void
     {
-        config(['hizmetburada.tips.iban' => 'TR00 0000 0000 0000 0000 0000 00']);
+        config(['isinin_ehli.tips.iban' => 'TR00 0000 0000 0000 0000 0000 00']);
         $member = User::factory()->create(['name' => 'Destekçi Deniz']);
 
         $component = Livewire::actingAs($member)

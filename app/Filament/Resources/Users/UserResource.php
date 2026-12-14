@@ -56,7 +56,7 @@ class UserResource extends Resource
                 TextInput::make('headline')->label('Kısa tanıtım')->maxLength(120),
                 Select::make('city')
                     ->label('Şehir')
-                    ->options(fn (): array => array_combine(config('hizmetburada.cities'), config('hizmetburada.cities')))
+                    ->options(fn (): array => array_combine(config('isinin_ehli.cities'), config('isinin_ehli.cities')))
                     ->searchable(),
                 TextInput::make('phone')->label('Telefon')->tel()->maxLength(30),
                 TextInput::make('whatsapp')->label('WhatsApp')->tel()->maxLength(30),
@@ -84,7 +84,7 @@ class UserResource extends Resource
             ->filters([
                 SelectFilter::make('role')->label('Tür')->options(UserRole::class),
                 SelectFilter::make('city')->label('Şehir')
-                    ->options(fn (): array => array_combine(config('hizmetburada.cities'), config('hizmetburada.cities')))
+                    ->options(fn (): array => array_combine(config('isinin_ehli.cities'), config('isinin_ehli.cities')))
                     ->searchable(),
                 TernaryFilter::make('is_listed')->label('Listede'),
                 TernaryFilter::make('is_admin')->label('Yönetici'),

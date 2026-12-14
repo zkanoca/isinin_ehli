@@ -106,7 +106,7 @@ class MyProfile extends Page
                                 ->visible($isProvider),
                             Select::make('city')
                                 ->label('Şehir')
-                                ->options(fn (): array => array_combine(config('hizmetburada.cities'), config('hizmetburada.cities')))
+                                ->options(fn (): array => array_combine(config('isinin_ehli.cities'), config('isinin_ehli.cities')))
                                 ->searchable(),
                             TextInput::make('district')
                                 ->label('İlçe')

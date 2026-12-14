@@ -38,7 +38,7 @@ class MemberPanelProvider extends PanelProvider
             ->registration(Register::class)
             ->passwordReset()
             ->profile(isSimple: false)
-            ->brandName('hizmetburada')
+            ->brandName('İşinin Ehli')
             ->homeUrl(fn (): string => route('home'))
             ->favicon(asset('favicon.svg'))
             ->colors([
