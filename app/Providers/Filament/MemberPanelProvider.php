@@ -15,6 +15,7 @@ use Filament\PanelProvider;
 use Filament\Support\Colors\Color;
 use Filament\Support\Icons\Heroicon;
 use Filament\Widgets\AccountWidget;
+use Illuminate\Contracts\View\View;
 use Illuminate\Cookie\Middleware\AddQueuedCookiesToResponse;
 use Illuminate\Cookie\Middleware\EncryptCookies;
 use Illuminate\Foundation\Http\Middleware\PreventRequestForgery;
@@ -39,6 +40,8 @@ class MemberPanelProvider extends PanelProvider
             ->passwordReset()
             ->profile(isSimple: false)
             ->brandName('İşin Ehli')
+            ->brandLogo(fn (): View => view('filament.brand'))
+            ->brandLogoHeight('2.25rem')
             ->homeUrl(fn (): string => route('home'))
             ->favicon(asset('logo.png'))
             ->colors([

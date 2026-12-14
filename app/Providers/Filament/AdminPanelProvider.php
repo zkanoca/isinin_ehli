@@ -13,6 +13,7 @@ use Filament\Panel;
 use Filament\PanelProvider;
 use Filament\Support\Colors\Color;
 use Filament\Support\Icons\Heroicon;
+use Illuminate\Contracts\View\View;
 use Illuminate\Cookie\Middleware\AddQueuedCookiesToResponse;
 use Illuminate\Cookie\Middleware\EncryptCookies;
 use Illuminate\Foundation\Http\Middleware\PreventRequestForgery;
@@ -29,6 +30,8 @@ class AdminPanelProvider extends PanelProvider
             ->path('admin')
             ->login()
             ->brandName('İşin Ehli · yönetim')
+            ->brandLogo(fn (): View => view('filament.brand', ['label' => 'yönetim']))
+            ->brandLogoHeight('2.25rem')
             ->favicon(asset('logo.png'))
             ->colors([
                 'primary' => Color::hex('#047860'),
