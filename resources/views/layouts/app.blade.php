@@ -8,7 +8,8 @@
     <title>{{ filled($title ?? null) ? $title.' · '.config('app.name') : config('app.name').' · Ücretsiz hizmet bulma platformu' }}</title>
     <meta name="description" content="{{ $description ?? 'Usta, öğretmen, danışman ve daha fazlası: hizmet verenlere ücretsiz ulaşın. Teklif ücreti yok, komisyon yok.' }}">
     <meta name="theme-color" content="#047860">
-    <link rel="icon" href="{{ asset('favicon.svg') }}" type="image/svg+xml">
+    <link rel="icon" href="{{ asset('logo.png') }}" type="image/png">
+    <link rel="apple-touch-icon" href="{{ asset('logo.png') }}">
 
     @fonts
     @vite(['resources/css/app.css', 'resources/js/app.js'])

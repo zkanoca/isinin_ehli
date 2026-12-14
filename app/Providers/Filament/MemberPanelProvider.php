@@ -40,7 +40,7 @@ class MemberPanelProvider extends PanelProvider
             ->profile(isSimple: false)
             ->brandName('İşin Ehli')
             ->homeUrl(fn (): string => route('home'))
-            ->favicon(asset('favicon.svg'))
+            ->favicon(asset('logo.png'))
             ->colors([
                 'primary' => Color::hex('#047860'),
                 'warning' => Color::Amber,
