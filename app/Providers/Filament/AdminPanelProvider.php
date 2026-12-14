@@ -28,7 +28,7 @@ class AdminPanelProvider extends PanelProvider
             ->id('admin')
             ->path('admin')
             ->login()
-            ->brandName('İşinin Ehli · yönetim')
+            ->brandName('İşin Ehli · yönetim')
             ->favicon(asset('favicon.svg'))
             ->colors([
                 'primary' => Color::hex('#047860'),

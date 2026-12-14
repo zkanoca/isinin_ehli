@@ -1,6 +1,8 @@
-# İşinin Ehli
+# İşin Ehli
 
-İşinin Ehli, hizmet arayan müşterileri ustalar ve hizmet verenlerle buluşturan ücretsiz bir platformdur. Ziyaretçiler hizmet verenleri kategoriye, hizmete ve şehre göre arayabilir; üyeler profillerini panelden yönetir. Site tamamen ücretsizdir, isteyen üyeler gönüllü olarak bahşiş gönderebilir.
+İşin Ehli, hizmet arayan müşterileri ustalar ve hizmet verenlerle buluşturan ücretsiz bir platformdur. Ziyaretçiler hizmet verenleri kategoriye, hizmete ve şehre göre arayabilir; üyeler profillerini panelden yönetir. Site tamamen ücretsizdir, isteyen üyeler gönüllü olarak bahşiş gönderebilir.
+
+Canlı site: https://isinehli.zkanoca.com
 
 ## Özellikler
 
